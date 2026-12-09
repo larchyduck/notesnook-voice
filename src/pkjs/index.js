@@ -49,13 +49,13 @@ function postNote(text) {
   }
 
   var payload = {
-    title: makeTitle(text),
+    title: 'Note vocale Pebble, ' + timestamp(),
     type: 'note',
     source: 'pebble',
     version: 1,
     content: {
       type: 'html',
-      data: '<p>' + escapeHtml(text) + '</p><p><em>Note vocale Pebble, ' + timestamp() + '</em></p>'
+      data: '<p>' + escapeHtml(text) + '</p>'
     }
   };
 
