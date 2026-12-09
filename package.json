@@ -1,0 +1,22 @@
+{
+  "name": "notesnook-voice",
+  "author": "larchyduck",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Notesnook Voice",
+    "uuid": "4335a59f-c38a-4a83-91e4-20d5f3f2a390",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["emery"],
+    "watchapp": { "watchface": false },
+    "capabilities": ["configurable"],
+    "messageKeys": ["NOTE_TEXT", "STATUS"],
+    "usesPermissions": [
+      { "name": "Internet", "parameters": { "domains": ["inbox.notesnook.com"] } }
+    ],
+    "resources": { "media": [] }
+  }
+}
